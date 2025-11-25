@@ -1,0 +1,5 @@
+- Define core backend endpoints that support the project's primary user workflows (e.g., user authentication, account management, content/data retrieval, content/data creation and updates, and any required administrative actions).
+- Establish clear data models and validations for all entities referenced in the project (e.g., users, sessions, profiles, primary content items, and related metadata), including required fields, optional fields, and error states.
+- Provide role-based access control rules and permissions for all backend operations, specifying which roles can read, create, update, or delete each type of data, and what actions are restricted.
+- Implement consistent request/response structures, including standardized error handling, pagination for list endpoints, search/filter parameters, and localization considerations where applicable.
+- Set up environment-dependent configurations for the backend (e.g., development, staging, production), including service health checks, uptime monitoring requirements, and logging/reporting expectations for key events and failures.
